@@ -1,0 +1,245 @@
+[
+  {
+    "id": "aaditwo",
+    "name": "Aadit",
+    "pokemonName": "Aaditwo",
+    "image": "/characters/Aaditwo.jpeg",
+    "type": "Psychic",
+    "move": "Psystrike Surge",
+    "description": "Created in a lab of high-level coding. Possesses supreme intellectual foresight."
+  },
+  {
+    "id": "aagnine",
+    "name": "Aag",
+    "pokemonName": "Aagnine",
+    "image": "/characters/Aagnine.jpeg",
+    "type": "Fire",
+    "move": "Extreme Speed Flare",
+    "description": "Known for regal presence and intense fiery passion. Moves faster than a deadline."
+  },
+  {
+    "id": "abhisaur",
+    "name": "Abhi",
+    "pokemonName": "Abhisaur",
+    "image": "/characters/Abhisaur.jpeg",
+    "type": "Grass",
+    "move": "Solar Beam Blast",
+    "description": "Grounded and sturdy. Absorbs wisdom from nature and radiates positive vibes."
+  },
+  {
+    "id": "abibuzz",
+    "name": "Abi",
+    "pokemonName": "Abibuzz",
+    "image": "/characters/Abibuzz.jpeg",
+    "type": "Electric",
+    "move": "Thunderbolt Buzz",
+    "description": "Constantly buzzing with high voltage energy and unstoppable enthusiasm."
+  },
+  {
+    "id": "amander",
+    "name": "Aman",
+    "pokemonName": "Amander",
+    "image": "/characters/Amander.jpeg",
+    "type": "Fire",
+    "move": "Flame Tail Slash",
+    "description": "Has a fiery spirit that never goes out. Always ready for the next big adventure."
+  },
+  {
+    "id": "anmoltres",
+    "name": "Anmol",
+    "pokemonName": "Anmoltres",
+    "image": "/characters/Anmoltres.jpeg",
+    "type": "Flying",
+    "move": "Sky Inferno",
+    "description": "Legendary fire bird. Soars through the skies spreading warmth and cheer wherever it goes."
+  },
+  {
+    "id": "anuratle",
+    "name": "Anurag",
+    "pokemonName": "Anuratle",
+    "image": "/characters/Anuratle.jpeg",
+    "type": "Water",
+    "move": "Hydro Cannon",
+    "description": "Cool and adaptable under pressure. Shell protects against all forms of stress."
+  },
+  {
+    "id": "bhargonite",
+    "name": "Bhargav",
+    "pokemonName": "Bhargonite",
+    "image": "/characters/Bhargonite.jpeg",
+    "type": "Dragon",
+    "move": "Hyper Beam",
+    "description": "Kind-hearted dragon of immense strength. Flies faster than the speed of sound."
+  },
+  {
+    "id": "eshazard",
+    "name": "Eshaan",
+    "pokemonName": "Eshazard",
+    "image": "/characters/Eshazard.jpeg",
+    "type": "Fire",
+    "move": "Assignment Blaze",
+    "description": "Rarely seen outside study sessions. Known to emit intense flames when deadlines approach."
+  },
+  {
+    "id": "gladduck",
+    "name": "Glad",
+    "pokemonName": "Gladduck",
+    "image": "/characters/Gladduck.jpeg",
+    "type": "Water",
+    "move": "Confusion Headache",
+    "description": "Always pondering deep thoughts. Surprises everyone when hidden powers suddenly unlock."
+  },
+  {
+    "id": "jahnavair",
+    "name": "Jahnavi",
+    "pokemonName": "Jahnavair",
+    "image": "/characters/Jahnavair.jpeg",
+    "type": "Dragon",
+    "move": "Mist Dragon Wave",
+    "description": "Elegant dragon that glides through mist and brings good fortune to friends."
+  },
+  {
+    "id": "jefreypuff",
+    "name": "Jefrey",
+    "pokemonName": "Jefreypuff",
+    "image": "/characters/Jefreypuff.jpeg",
+    "type": "Normal",
+    "move": "Snack Attack",
+    "description": "Deceptively soft exterior hides surprising power. Hums constantly and nobody knows why."
+  },
+  {
+    "id": "mannath",
+    "name": "Mannat",
+    "pokemonName": "Mannath",
+    "image": "/characters/Mannath.jpeg",
+    "type": "Ground",
+    "move": "Earth Tremor",
+    "description": "Solid as a mountain. Holds down the fort and keeps the crew grounded."
+  },
+  {
+    "id": "mithamp",
+    "name": "Mith",
+    "pokemonName": "Mithamp",
+    "image": "/characters/Mithamp.jpeg",
+    "type": "Fighting",
+    "move": "Dynamic Punch",
+    "description": "Possesses four arms of motivation. Can carry the whole team effortlessly."
+  },
+  {
+    "id": "mithras",
+    "name": "Mithil",
+    "pokemonName": "Mithras",
+    "image": "/characters/Mithras.jpeg",
+    "type": "Ice",
+    "move": "Glacial Surge",
+    "description": "Cool, calm, and collected under pressure. Freezes opponents with chilling frost aura."
+  },
+  {
+    "id": "namitto",
+    "name": "Nami",
+    "pokemonName": "Namitto",
+    "image": "/characters/Namitto.jpeg",
+    "type": "Normal",
+    "move": "Transform Vibe",
+    "description": "Highly versatile friend who can adapt to any social gathering instantly."
+  },
+  {
+    "id": "prangar",
+    "name": "Pranav",
+    "pokemonName": "Prangar",
+    "image": "/characters/Prangar.jpeg",
+    "type": "Ghost",
+    "move": "Shadow Ball",
+    "description": "Loves mischievous jokes and sneaking up unexpectedly with funny memes."
+  },
+  {
+    "id": "raichu",
+    "name": "Rai",
+    "pokemonName": "Raichu",
+    "image": "/characters/Raichu.jpeg",
+    "type": "Electric",
+    "move": "Volt Tackle",
+    "description": "High energy electric warrior. Stores electricity in its cheeks for epic gaming sessions."
+  },
+  {
+    "id": "rakshados",
+    "name": "Rakshit",
+    "pokemonName": "Rakshados",
+    "image": "/characters/Rakshados.jpeg",
+    "type": "Water",
+    "move": "Waterfall Rampage",
+    "description": "Fierce sea monster that emerges from deep waters whenever a challenge arrives."
+  },
+  {
+    "id": "richikarp",
+    "name": "Richi",
+    "pokemonName": "Richikarp",
+    "image": "/characters/Richikarp.jpeg",
+    "type": "Water",
+    "move": "Splash Evolution",
+    "description": "Underestimated at first, but secretly storing energy for a legendary Gyarados evolution."
+  },
+  {
+    "id": "samyakazam",
+    "name": "Samyak",
+    "pokemonName": "Samyakazam",
+    "image": "/characters/Samyakazam.jpeg",
+    "type": "Psychic",
+    "move": "Cosmic Telekinesis",
+    "description": "Brain power over 5000 IQ. Solves complex problems before anyone else even understands them."
+  },
+  {
+    "id": "sanjeevee",
+    "name": "Sanjeev",
+    "pokemonName": "Sanjeevee",
+    "image": "/characters/Sanjeevee.jpeg",
+    "type": "Normal",
+    "move": "Adaptability Tackle",
+    "description": "Has infinite potential. Can evolve into whatever the team needs at any moment."
+  },
+  {
+    "id": "sanowak",
+    "name": "Sano",
+    "pokemonName": "Sanowak",
+    "image": "/characters/Sanowak.jpeg",
+    "type": "Ground",
+    "move": "Bonemerang Strike",
+    "description": "Wields a sacred bone staff with precision. Fiercely loyal protector of friends."
+  },
+  {
+    "id": "shambabra",
+    "name": "Shambhavi",
+    "pokemonName": "Shambabra",
+    "image": "/characters/Shambabra.jpeg",
+    "type": "Psychic",
+    "move": "Hypnotic Teleport",
+    "description": "Mystical psychic powers allow instant teleportation away from boring conversations."
+  },
+  {
+    "id": "sravulpix",
+    "name": "Sravan",
+    "pokemonName": "Sravulpix",
+    "image": "/characters/Sravulpix.jpeg",
+    "type": "Fire",
+    "move": "Ember Whiskers",
+    "description": "Cute six-tailed fire fox. Warm, friendly, and radiates cozy energy."
+  },
+  {
+    "id": "tahilax",
+    "name": "Tahi",
+    "pokemonName": "Tahilax",
+    "image": "/characters/Tahilax.jpeg",
+    "type": "Normal",
+    "move": "Chill Slam",
+    "description": "Appears permanently relaxed but can strike at blinding speed. Favorite move is napping."
+  },
+  {
+    "id": "vishnix",
+    "name": "Vishnu",
+    "pokemonName": "Vishnix",
+    "image": "/characters/Vishnix.jpeg",
+    "type": "Rock",
+    "move": "Rock Slide",
+    "description": "Immovable rock warrior. Unshakeable determination in the face of any obstacle."
+  }
+]
